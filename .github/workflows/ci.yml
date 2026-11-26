@@ -42,7 +42,7 @@ jobs:
         run: python3 scripts/check-package.py
       - name: Configure D3D12 worker
         if: runner.os == 'Windows'
-        run: cmake -S native -B target/native -G "Visual Studio 17 2022" -A x64
+        run: cmake -S native -B target/native -A x64
       - name: Compile shader and D3D12 worker
         if: runner.os == 'Windows'
         run: cmake --build target/native --config Release
