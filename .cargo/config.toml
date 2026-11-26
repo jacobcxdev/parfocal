@@ -1,0 +1,3 @@
+# Temporary development source for the registry dependency until RCA 0.1.0 ships.
+[patch.crates-io]
+rust-composable-architecture = { version = "=0.1.0", git = "https://github.com/jacobcxdev/rust-composable-architecture", rev = "06efe07a056f3e425bb1ae502dd4bd824f5b806c" }
